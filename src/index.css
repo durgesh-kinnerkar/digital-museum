@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #f4ecdf;
+    color: #2b2318;
+    font-family: Georgia, serif;
+  }
+}
+
+/* Vintage game map cartography filter */
+.leaflet-tile-pane {
+  filter: sepia(0.8) contrast(1.2) brightness(0.9) hue-rotate(-15deg);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #eadecd;
+}
+::-webkit-scrollbar-thumb {
+  background: #b59b75;
+  border-radius: 4px;
+}
